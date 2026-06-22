@@ -1,0 +1,12 @@
+# Python için
+__pycache__/
+*.pyc
+
+# IDE'ler ve editörler için
+.vscode/
+.idea/
+
+# Veritabanı ve gizli dosyalar için
+*.db
+*.sqlite
+.env
